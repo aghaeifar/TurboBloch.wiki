@@ -1,5 +1,6 @@
 
 Using tbb library for multi-threading:
+
 `source /opt/intel/oneapi/setvars.sh `
 `g++ bloch_sim.cpp ./CPU/bloch.cpp -o libbloch_sim.so \`
     `-Wl,--start-group ${MKLROOT}/lib/intel64/libmkl_intel_lp64.a \`
@@ -10,6 +11,7 @@ Using tbb library for multi-threading:
 
 
 Using OPENMP for multi-threading:
+
 `source /opt/intel/oneapi/setvars.sh `
 `g++ bloch.cpp -o libbloch.so \`
     `-Wl,--start-group ${MKLROOT}/lib/intel64/libmkl_intel_lp64.a \`
