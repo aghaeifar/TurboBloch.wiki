@@ -15,8 +15,6 @@ g++ bloch_sim.cpp ./CPU/bloch.cpp -o libbloch_sim.so \
 
 
 
-
-
 Using OPENMP for multi-threading:
 ----
 source /opt/intel/oneapi/setvars.sh 
